@@ -1,0 +1,3 @@
+#1 per creare la vasca ho inserito un cilindro a cui ho modellato i vertici utilizzando gli strumenti scala e sposta. per ricreare la superficie interna ho usato lo strumento inset nella superficie superiore, ne ho eliminato la superficie restante e trascinato i bordi verso il basso a piu ripetizioni modellandoli sempre con gli strumenti di scala e sposta.
+
+!https://github.com/riccardobernardis/labmod17_ex3/blob/14ef318ab374578ffdc5f8e710bb26fa185bd37d/img/tutorial/Schermata%202018-02-15%20alle%2023.02.34.png!
